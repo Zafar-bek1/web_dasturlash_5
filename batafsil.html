@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batafsil — Xorazm Bilim Markazi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="top">
+  <div class="topbar">
+    <div class="container topbar-inner caption">
+      <div class="topbar-left">
+        <span class="material-symbols-outlined i-16">campaign</span>
+        <span>Yangi o'quv mavsumi boshlanmoqda! 2025-yil qabuli ochiq.</span>
+      </div>
+      <div class="topbar-right">
+        <span><span class="material-symbols-outlined i-14">location_on</span>Urganch shahri, Al-Xorazmiy ko'chasi</span>
+        <span><span class="material-symbols-outlined i-14">call</span>+998 (62) 224-00-11</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+      <img alt="Xorazm Bilim Markazi logotipi" src="rasmlar/logo.png" width="160" height="160">
+      <span class="brand-text">
+        <span class="brand-name">Xorazm Bilim Markazi</span>
+        <span class="brand-sub">Zamonaviy Ta'lim Markazi</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Asosiy menyu">
+      <ul>
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a class="active" aria-current="page" href="batafsil.html">Batafsil</a></li>
+        <li><a href="index.html#courses">Kurslar</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="index.html#prices">Narxlar</a></li>
+        <li><a href="index.html#admission">Qabul bosqichlari</a></li>
+        <li><a href="aloqa.html">Aloqa</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="fav-counter" title="Sevimli kurslar soni"><span class="material-symbols-outlined i-18">favorite</span><b id="fav-count">0</b></span>
+      <a class="btn btn-amber nav-cta" href="aloqa.html">Qabulga yozilish</a>
+      <div class="avatar"><span class="material-symbols-outlined i-18">person</span></div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobil menyu">
+    <ul>
+      <li><a href="index.html">Bosh sahifa</a></li>
+      <li><a href="batafsil.html">Batafsil</a></li>
+      <li><a href="index.html#courses">Kurslar</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+      <li><a href="api-sahifa.html">Tashqi API</a></li>
+      <li><a href="index.html#prices">Narxlar</a></li>
+      <li><a href="index.html#admission">Qabul bosqichlari</a></li>
+      <li><a href="aloqa.html">Aloqa</a></li>
+      <li><a href="aloqa.html">Qabulga yozilish</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ===== Sahifa sarlavhasi ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb label-md" aria-label="Sahifa yo'li">
+        <a href="index.html">Bosh sahifa</a>
+        <span class="material-symbols-outlined i-16">chevron_right</span>
+        <b>Batafsil</b>
+      </nav>
+      <h1 class="display-hero">Xorazm Bilim Markazi haqida batafsil</h1>
+      <p class="body-lg">Urganch shahridagi markazimiz qanday ishlashi, kimlar o'qitishi va o'quvchilar qanday natijaga erishishi haqida bitta sahifada to'liq ma'lumot.</p>
+    </div>
+  </section>
+
+  <!-- ===== Missiya ===== -->
+  <section class="section bg-surface" id="mission">
+    <div class="container">
+      <div class="split">
+        <figure class="split-media">
+          <img alt="Markazning o'quv zali: o'quvchilar kompyuterlar oldida o'tirgan tasvir" src="rasmlar/zal.jpg" width="1000" height="700">
+          <figcaption>Markazning asosiy o'quv zali</figcaption>
+        </figure>
+        <div class="split-text">
+          <span class="pill label-md">Bizning maqsadimiz</span>
+          <h2 class="headline-lg">Xorazmda xalqaro darajadagi ta'limni qulay qilish</h2>
+          <p class="body-lg">Markaz Urganch shahrida dasturlash, xorijiy tillar va matematika bo'yicha amaliy bilim beradi. Har bir o'quvchi kurs oxirida o'z portfoliosi, imtihon natijasi yoki oliy o'quv yurtiga kirish tayyorgarligi bilan chiqadi.</p>
+          <ul class="mission-list">
+            <li>
+              <div class="icon-box"><span class="material-symbols-outlined i-22">flag</span></div>
+              <div><h3>Missiya</h3><p>Viloyat yoshlariga Toshkent yoki xorijga chiqmasdan sifatli ta'lim olish imkonini berish.</p></div>
+            </li>
+            <li>
+              <div class="icon-box"><span class="material-symbols-outlined i-22">visibility</span></div>
+              <div><h3>Ko'zlagan natija</h3><p>Bitiruvchilar mahalliy va xalqaro bozorda raqobatbardosh mutaxassis bo'lib chiqishi.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Raqamlar ===== -->
+  <section class="section bg-low" aria-labelledby="numbers-title">
+    <div class="container">
+      <h2 class="sr-only" id="numbers-title">Raqamlarda markaz</h2>
+      <div class="numbers">
+        <div class="number"><strong>1,500+</strong><span>Bitiruvchilar</span></div>
+        <div class="number"><strong>12+</strong><span>Tajribali mentorlar</span></div>
+        <div class="number amber"><strong>95%</strong><span>Ishga joylashish</span></div>
+        <div class="number"><strong>10-12</strong><span>Bir guruhdagi o'quvchilar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Qadriyatlar ===== -->
+  <section class="section bg-surface">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">Qadriyatlar</span>
+        <h2 class="headline-lg">Biz qanday ishlaymiz</h2>
+      </div>
+      <div class="cards-row narrow">
+        <article class="card value">
+          <div class="icon-box"><span class="material-symbols-outlined">engineering</span></div>
+          <h3 class="title-md">Amaliyot birinchi</h3>
+          <p>Har bir modul real topshiriq va loyiha bilan yakunlanadi, faqat nazariya bilan cheklanmaymiz.</p>
+        </article>
+        <article class="card value">
+          <div class="icon-box"><span class="material-symbols-outlined">person_search</span></div>
+          <h3 class="title-md">Individual yondashuv</h3>
+          <p>Guruhlar kichik bo'lgani uchun ustoz har bir o'quvchining darajasi va tezligini kuzatib boradi.</p>
+        </article>
+        <article class="card value">
+          <div class="icon-box"><span class="material-symbols-outlined">fact_check</span></div>
+          <h3 class="title-md">Ochiq baholash</h3>
+          <p>Haftalik testlar va mock imtihonlar natijasi o'quvchiga ham, ota-onaga ham ko'rinadi.</p>
+        </article>
+        <article class="card value">
+          <div class="icon-box"><span class="material-symbols-outlined">workspace_premium</span></div>
+          <h3 class="title-md">Tekshiriladigan sertifikat</h3>
+          <p>Har bir sertifikat QR-kod orqali onlayn bazada tekshiriladi.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Metodika ===== -->
+  <section class="section bg-low">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">O'quv jarayoni</span>
+        <h2 class="headline-lg">Kursning har bir bosqichi nimadan iborat</h2>
+        <p class="body-lg">O'quvchi markazga kelgan kundan sertifikat olguncha shu yo'ldan o'tadi.</p>
+      </div>
+      <div class="timeline">
+        <div class="t-item">
+          <div class="t-rail"><div class="t-dot"><span class="material-symbols-outlined i-20">analytics</span></div></div>
+          <div class="t-body"><h3 class="title-md">Diagnostik test</h3><p>Bepul suhbat va test orqali boshlang'ich daraja aniqlanadi, shunga qarab guruh tanlanadi.</p></div>
+        </div>
+        <div class="t-item">
+          <div class="t-rail"><div class="t-dot"><span class="material-symbols-outlined i-20">menu_book</span></div></div>
+          <div class="t-body"><h3 class="title-md">Modullar bo'yicha o'qish</h3><p>Kurs mustaqil mavzuli modullarga bo'lingan. Har bir modul oxirida nazorat imtihoni o'tkaziladi.</p></div>
+        </div>
+        <div class="t-item">
+          <div class="t-rail"><div class="t-dot"><span class="material-symbols-outlined i-20">quiz</span></div></div>
+          <div class="t-body"><h3 class="title-md">Haftalik nazorat</h3><p>Diagnostik test va mock imtihonlar o'zlashtirish ko'rsatkichini doimiy ko'rsatib boradi.</p></div>
+        </div>
+        <div class="t-item">
+          <div class="t-rail"><div class="t-dot amber"><span class="material-symbols-outlined i-20">workspace_premium</span></div></div>
+          <div class="t-body"><h3 class="title-md">Yakuniy loyiha va sertifikat</h3><p>Yakuniy loyihani topshirgan o'quvchi QR-kodli rasmiy sertifikat oladi.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Jamoa ===== -->
+  <section class="section bg-surface" id="team">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">Ustozlar</span>
+        <h2 class="headline-lg">Sizni kimlar o'qitadi</h2>
+        <p class="body-lg">Har bir yo'nalishda amaliy tajribasi yoki xalqaro sertifikati bor mutaxassislar dars beradi.</p>
+      </div>
+      <div class="cards-row">
+        <article class="card member">
+          <div class="member-top">
+            <div class="member-avatar"><span class="material-symbols-outlined">code</span></div>
+            <div><h3 class="title-md">Dasturlash ustozlari</h3><span class="role label-md">IT va dasturlash</span></div>
+          </div>
+          <p>Real loyihalarda ishlagan amaliyotchi dasturchilar. Frontend, backend va jamoaviy ishlashni o'rgatadi.</p>
+          <div class="tags"><span class="tag blue label-md">Python</span><span class="tag blue label-md">JavaScript</span><span class="tag blue label-md">Django</span></div>
+        </article>
+        <article class="card member">
+          <div class="member-top">
+            <div class="member-avatar amber"><span class="material-symbols-outlined">translate</span></div>
+            <div><h3 class="title-md">Til ustozlari</h3><span class="role label-md">Ingliz va rus tillari</span></div>
+          </div>
+          <p>IELTS 8.0+ sertifikatli mutaxassislar. Xalqaro imtihon va ravon so'zlashuvga tayyorlaydi.</p>
+          <div class="tags"><span class="tag amber label-md">IELTS</span><span class="tag amber label-md">CEFR</span><span class="tag amber label-md">Speaking</span></div>
+        </article>
+        <article class="card member">
+          <div class="member-top">
+            <div class="member-avatar slate"><span class="material-symbols-outlined">calculate</span></div>
+            <div><h3 class="title-md">Matematika ustozlari</h3><span class="role label-md">Aniq fanlar</span></div>
+          </div>
+          <p>Oliy toifali pedagoglar. Oliy o'quv yurtlariga kirish va olimpiada masalalariga tayyorlaydi.</p>
+          <div class="tags"><span class="tag slate label-md">Mantiq</span><span class="tag slate label-md">Olimpiada</span><span class="tag slate label-md">Mock test</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Jihozlar ===== -->
+  <section class="section bg-low">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">Infratuzilma</span>
+        <h2 class="headline-lg">O'qish uchun qulay muhit</h2>
+      </div>
+      <div class="facility">
+        <article class="card"><div class="icon-box"><span class="material-symbols-outlined">laptop_mac</span></div><div><h3 class="title-md">Kompyuter sinflari</h3><p>So'nggi rusumdagi kompyuterlar va ergonomik mebellar.</p></div></article>
+        <article class="card"><div class="icon-box"><span class="material-symbols-outlined">wifi</span></div><div><h3 class="title-md">Tezkor internet</h3><p>1 Gb/s optik internet bilan real loyihalar ustida ishlash.</p></div></article>
+        <article class="card"><div class="icon-box"><span class="material-symbols-outlined">local_library</span></div><div><h3 class="title-md">Kutubxona</h3><p>Oxford va Cambridge o'quv qo'llanmalari hamda audio-vizual resurslar.</p></div></article>
+        <article class="card"><div class="icon-box"><span class="material-symbols-outlined">devices</span></div><div><h3 class="title-md">Raqamli test bazasi</h3><p>Mashq va mock imtihonlar uchun onlayn test platformasi.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Galereya ===== -->
+  <section class="section bg-surface" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">Galereya</span>
+        <h2 class="headline-lg">Markazdan lavhalar</h2>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img alt="Kompyuter laboratoriyasi: qator monitorlar va o'quvchilar" src="rasmlar/laboratoriya.jpg" width="1000" height="700">
+          <figcaption>Kompyuter laboratoriyasi — real loyihalar ustida ishlash joyi</figcaption>
+        </figure>
+        <figure>
+          <img alt="Kutubxona: kitob javonlari va o'quv adabiyotlari" src="rasmlar/kutubxona.jpg" width="1000" height="700">
+          <figcaption>Kutubxona — Oxford va Cambridge qo'llanmalari fondi</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section bg-low" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">Savol-javob</span>
+        <h2 class="headline-lg">Ko'p so'raladigan savollar</h2>
+      </div>
+      <div class="faq-row">
+        <div class="faq">
+        <details>
+          <summary>Diagnostik test pullikmi? <span class="material-symbols-outlined">expand_more</span></summary>
+          <div class="answer">Yo'q, suhbat va diagnostik test bepul. Natija bo'yicha sizga mos kurs va guruh tavsiya qilinadi.</div>
+        </details>
+        <details>
+          <summary>Bir guruhda nechta o'quvchi bo'ladi? <span class="material-symbols-outlined">expand_more</span></summary>
+          <div class="answer">Maksimal 10-12 nafar. Shu sababli ustoz har bir o'quvchiga yetarlicha vaqt ajrata oladi.</div>
+        </details>
+        <details>
+          <summary>Dars vaqtini tanlash mumkinmi? <span class="material-symbols-outlined">expand_more</span></summary>
+          <div class="answer">Ha. Ertalabki, tushki yoki kechki smenadan o'zingizga qulayini va maqsadingizga mos guruhni tanlaysiz.</div>
+        </details>
+        <details>
+          <summary>Sertifikat qanday tekshiriladi? <span class="material-symbols-outlined">expand_more</span></summary>
+          <div class="answer">Har bir sertifikatda QR-kod bor. Uni skaner qilsangiz, onlayn bazada sertifikat haqiqiyligi ko'rinadi.</div>
+        </details>
+        <details>
+          <summary>Qabulga qanday yozilaman? <span class="material-symbols-outlined">expand_more</span></summary>
+          <div class="answer">Aloqa sahifasidagi formani to'ldiring yoki Al-Xorazmiy ko'chasidagi markazga kelib ro'yxatdan o'ting. Operatorimiz 15 daqiqa ichida bog'lanadi.</div>
+        </details>
+        </div>
+        <aside class="aside-note" aria-labelledby="ask-title">
+          <h3 class="title-md" id="ask-title">Savolingiz qoldimi?</h3>
+          <p>Javobini topa olmagan bo'lsangiz, mutaxassisimizga yozing. Ish vaqtida 15 daqiqa ichida javob beramiz.</p>
+          <a class="btn btn-amber" href="aloqa.html"><span>Savol yuborish</span><span class="material-symbols-outlined i-18">send</span></a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="section bg-surface">
+    <div class="container">
+      <div class="cta">
+        <div class="cta-text">
+          <h2 class="headline-lg">O'qishni bugundan boshlang</h2>
+          <p class="body-lg">Bepul konsultatsiyaga yoziling, mutaxassisimiz o'quv rejangizni birga tuzadi.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-amber" href="aloqa.html"><span>Konsultatsiya olish</span><span class="material-symbols-outlined i-18">send</span></a>
+          <a class="btn btn-ghost-light" href="index.html#prices"><span>Narxlarni ko'rish</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img alt="Xorazm Bilim Markazi logotipi" src="rasmlar/logo.png" width="160" height="160">
+          <span class="title-md">Xorazm Bilim Markazi</span>
+        </div>
+        <p>Urganch shahrida xalqaro standartlar asosida sifatli ta'lim beruvchi zamonaviy intellektual maskan.</p>
+        <div class="verified label-md">
+          <span class="material-symbols-outlined i-20">verified</span>
+          <span>Davlat akkreditatsiyasidan o'tgan</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tezkor havolalar</h4>
+        <ul>
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="batafsil.html">Biz haqimizda (batafsil)</a></li>
+          <li><a href="index.html#courses">O'quv kurslari</a></li>
+          <li><a href="katalog.html">Kurslar katalogi</a></li>
+          <li><a href="api-sahifa.html">Davlatlar (tashqi API)</a></li>
+          <li><a href="index.html#prices">Narxlar va jadval</a></li>
+          <li><a href="index.html#terms">Ta'limiy lug'at</a></li>
+          <li><a href="aloqa.html">Aloqa va ariza</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa va manzil</h4>
+        <div class="footer-contact">
+          <p><span class="material-symbols-outlined i-20">location_on</span><span>O'zbekiston, Xorazm viloyati, Urganch shahri, Al-Xorazmiy ko'chasi, 28-uy</span></p>
+          <p><span class="material-symbols-outlined i-20">call</span><span>+998 (62) 224-00-11 / 224-00-12</span></p>
+          <p><span class="material-symbols-outlined i-20">mail</span><span>qabul@xorazmbilim.uz</span></p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Qulaylik</h4>
+        <p>Sahifaning yuqori qismiga darhol o'tish uchun quyidagi tugmadan foydalaning.</p>
+        <a class="to-top" href="#top"><span class="material-symbols-outlined i-18">arrow_upward</span>Yuqoriga qaytish</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2025 Xorazm Bilim Markazi. Barcha huquqlar himoyalangan.</div>
+      <nav aria-label="Pastki menyu">
+        <ul>
+          <li><a href="batafsil.html">Markaz haqida</a></li>
+          <li><a href="index.html#prices">Narxlar</a></li>
+          <li><a href="aloqa.html">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<a class="up-btn" href="#top" aria-label="Sahifa boshiga qaytish"><span class="material-symbols-outlined">arrow_upward</span></a>
+
+<script src="js/ui.js"></script>
+</body>
+</html>

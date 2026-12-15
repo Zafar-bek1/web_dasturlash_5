@@ -1,0 +1,9 @@
+# bog'liqliklar — npm install bilan qayta tiklanadi
+node_modules/
+
+# vaqtincha va tizim fayllari
+*.tmp
+.env
+.DS_Store
+Thumbs.db
+npm-debug.log*

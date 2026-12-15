@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa va qabulga ariza — Xorazm Bilim Markazi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="top">
+  <div class="topbar">
+    <div class="container topbar-inner caption">
+      <div class="topbar-left">
+        <span class="material-symbols-outlined i-16">campaign</span>
+        <span>Yangi o'quv mavsumi boshlanmoqda! 2025-yil qabuli ochiq.</span>
+      </div>
+      <div class="topbar-right">
+        <span><span class="material-symbols-outlined i-14">location_on</span>Urganch shahri, Al-Xorazmiy ko'chasi</span>
+        <span><span class="material-symbols-outlined i-14">call</span>+998 (62) 224-00-11</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+      <img alt="Xorazm Bilim Markazi logotipi" src="rasmlar/logo.png" width="160" height="160">
+      <span class="brand-text">
+        <span class="brand-name">Xorazm Bilim Markazi</span>
+        <span class="brand-sub">Zamonaviy Ta'lim Markazi</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Asosiy menyu">
+      <ul>
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="batafsil.html">Batafsil</a></li>
+        <li><a href="index.html#courses">Kurslar</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+        <li><a href="index.html#prices">Narxlar</a></li>
+        <li><a href="index.html#admission">Qabul bosqichlari</a></li>
+        <li><a class="active" aria-current="page" href="aloqa.html">Aloqa</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="fav-counter" title="Sevimli kurslar soni"><span class="material-symbols-outlined i-18">favorite</span><b id="fav-count">0</b></span>
+      <a class="btn btn-amber nav-cta" href="aloqa.html">Qabulga yozilish</a>
+      <div class="avatar"><span class="material-symbols-outlined i-18">person</span></div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobil menyu">
+    <ul>
+      <li><a href="index.html">Bosh sahifa</a></li>
+      <li><a href="batafsil.html">Batafsil</a></li>
+      <li><a href="index.html#courses">Kurslar</a></li>
+        <li><a href="katalog.html">Katalog</a></li>
+      <li><a href="api-sahifa.html">Tashqi API</a></li>
+      <li><a href="index.html#prices">Narxlar</a></li>
+      <li><a href="index.html#admission">Qabul bosqichlari</a></li>
+      <li><a href="aloqa.html">Aloqa</a></li>
+      <li><a href="aloqa.html">Qabulga yozilish</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ===== Sahifa sarlavhasi ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb label-md" aria-label="Sahifa yo'li">
+        <a href="index.html">Bosh sahifa</a>
+        <span class="material-symbols-outlined i-16">chevron_right</span>
+        <b>Aloqa</b>
+      </nav>
+      <h1 class="display-hero">Qabulga ariza va aloqa</h1>
+      <p class="body-lg">Formani to'ldiring — mutaxassisimiz siz bilan 15 daqiqa ichida bog'lanib, mos kurs va dars vaqtini tanlashda yordam beradi.</p>
+    </div>
+  </section>
+
+  <!-- ===== Forma va aloqa ma'lumotlari ===== -->
+  <section class="section bg-surface" id="form-section">
+    <div class="container">
+      <div class="contact-row">
+        <article class="form-card">
+          <header>
+            <h2 class="headline-md">Bepul konsultatsiyaga yoziling</h2>
+            <p>Yulduzcha (*) bilan belgilangan maydonlar majburiy.</p>
+          </header>
+
+          <form class="form" id="consultation-form" method="post" novalidate>
+            <div class="form-line">
+              <div class="field">
+                <label for="fullname">Ism-familiyangiz *</label>
+                <input id="fullname" name="fullname" type="text" placeholder="Masalan: Sardor Rahimov" autocomplete="name" required>
+                <span class="error" data-error="fullname" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="birthdate">Tug'ilgan sana</label>
+                <input id="birthdate" name="birthdate" type="date" min="1960-01-01" max="2019-12-31">
+              </div>
+            </div>
+
+            <div class="form-line">
+              <div class="field">
+                <label for="phone">Telefon raqamingiz *</label>
+                <input id="phone" name="phone" type="tel" placeholder="+998901234567" pattern="\+998[0-9]{9}" title="Format: +998 va 9 ta raqam, masalan +998901234567" autocomplete="tel" required>
+                <span class="help">Format: +998901234567</span>
+                <span class="error" data-error="phone" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="email">Elektron pochta *</label>
+                <input id="email" name="email" type="email" placeholder="sardor@example.com" autocomplete="email" required>
+                <span class="error" data-error="email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-line">
+              <div class="field">
+                <label for="course">Qiziqqan yo'nalishingiz *</label>
+                <select id="course" name="course" required>
+                  <option value="" disabled selected>Yo'nalishni tanlang</option>
+                  <option value="frontend">Frontend dasturlash (600 000 so'm/oy)</option>
+                  <option value="backend">Backend dasturlash (700 000 so'm/oy)</option>
+                  <option value="ielts">IELTS English (550 000 so'm/oy)</option>
+                  <option value="russian">Rus tili (400 000 so'm/oy)</option>
+                  <option value="math">Matematika, abituriyentlar uchun (450 000 so'm/oy)</option>
+                  <option value="logic">Mantiq va olimpiada (350 000 so'm/oy)</option>
+                </select>
+                <span class="error" data-error="course" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="days">Haftada necha kun o'qimoqchisiz?</label>
+                <input id="days" name="days" type="number" min="2" max="6" value="3">
+                <span class="error" data-error="days" role="alert"></span>
+              </div>
+            </div>
+
+            <fieldset class="choice-group">
+              <legend>Hozirgi bilim darajangiz</legend>
+              <div class="choices">
+                <label class="choice" for="level-beginner"><input id="level-beginner" type="radio" name="level" value="beginner" checked> Boshlang'ich</label>
+                <label class="choice" for="level-middle"><input id="level-middle" type="radio" name="level" value="middle"> O'rta</label>
+                <label class="choice" for="level-advanced"><input id="level-advanced" type="radio" name="level" value="advanced"> Yuqori</label>
+              </div>
+            </fieldset>
+
+            <fieldset class="choice-group">
+              <legend>Qulay dars vaqti</legend>
+              <div class="choices">
+                <label class="choice" for="shift-morning"><input id="shift-morning" type="radio" name="shift" value="morning"> Ertalabki</label>
+                <label class="choice" for="shift-day"><input id="shift-day" type="radio" name="shift" value="day" checked> Tushki</label>
+                <label class="choice" for="shift-evening"><input id="shift-evening" type="radio" name="shift" value="evening"> Kechki</label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="message">Xabar yoki qo'shimcha savol</label>
+              <textarea id="message" name="message" rows="4" placeholder="Dars vaqtlari yoki tayyorgarlik darajangiz haqida yozing..."></textarea>
+                <span class="error" data-error="message" role="alert"></span>
+            </div>
+
+            <div class="check">
+              <input id="news" type="checkbox" name="news" value="yes">
+              <label for="news">Yangi kurslar va chegirmalar haqida xabar olishni xohlayman</label>
+            </div>
+            <div class="check">
+              <input id="agree" type="checkbox" name="agree" value="yes" required>
+              <label for="agree">Shaxsiy ma'lumotlarim ariza ko'rib chiqilishi uchun ishlatilishiga roziman *</label>
+            </div>
+            <span class="error" data-error="agree" role="alert"></span>
+
+            <div class="success label-md" id="form-success-msg" role="status">
+              <span class="material-symbols-outlined i-18">check_circle</span>
+              <span>Arizangiz qabul qilindi! Tez orada operatorimiz bog'lanadi.</span>
+            </div>
+
+            <button class="btn btn-amber" type="submit">
+              <span>Ariza yuborish</span>
+              <span class="material-symbols-outlined i-20">send</span>
+            </button>
+          </form>
+        </article>
+
+        <aside class="contact-info" aria-label="Aloqa ma'lumotlari">
+          <div class="card info">
+            <div class="icon-box"><span class="material-symbols-outlined">location_on</span></div>
+            <div>
+              <h2 class="title-md">Manzilimiz</h2>
+              <p>Xorazm viloyati, Urganch shahri, Al-Xorazmiy ko'chasi, 28-uy.</p>
+              <p class="hint">Mo'ljal: Markaziy yoshlar bog'i ro'parasi</p>
+            </div>
+          </div>
+          <div class="card info">
+            <div class="icon-box"><span class="material-symbols-outlined">call</span></div>
+            <div>
+              <h2 class="title-md">Telefon raqamlar</h2>
+              <p class="strong">+998 (62) 224-00-11<br>+998 (91) 420-11-22</p>
+            </div>
+          </div>
+          <div class="card info">
+            <div class="icon-box"><span class="material-symbols-outlined">mail</span></div>
+            <div>
+              <h2 class="title-md">Elektron pochta</h2>
+              <p>info@xorazmbilim.uz<br>qabul@xorazmbilim.uz</p>
+            </div>
+          </div>
+          <div class="card info">
+            <div class="icon-box"><span class="material-symbols-outlined">schedule</span></div>
+            <div>
+              <h2 class="title-md">Ish vaqti</h2>
+              <p>Dushanba – Shanba: 08:30 – 20:00<br><span class="off">Yakshanba: dam olish kuni</span></p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Xarita ===== -->
+  <section class="section bg-low" id="map">
+    <div class="container">
+      <div class="section-head">
+        <span class="pill label-md">Xarita</span>
+        <h2 class="headline-lg">Bizni Urganch shahrida toping</h2>
+        <p class="body-lg">Xaritada Urganch shahri markazi ko'rsatilgan. Aniq manzil va mo'ljalni yuqoridagi aloqa ma'lumotlaridan oling.</p>
+      </div>
+      <div class="map-frame">
+        <iframe title="Urganch shahri xaritasi (OpenStreetMap)" src="https://www.openstreetmap.org/export/embed.html?bbox=60.5900%2C41.5300%2C60.6800%2C41.5750&amp;layer=mapnik&amp;marker=41.5530%2C60.6333" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img alt="Xorazm Bilim Markazi logotipi" src="rasmlar/logo.png" width="160" height="160">
+          <span class="title-md">Xorazm Bilim Markazi</span>
+        </div>
+        <p>Urganch shahrida xalqaro standartlar asosida sifatli ta'lim beruvchi zamonaviy intellektual maskan.</p>
+        <div class="verified label-md">
+          <span class="material-symbols-outlined i-20">verified</span>
+          <span>Davlat akkreditatsiyasidan o'tgan</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Tezkor havolalar</h4>
+        <ul>
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="batafsil.html">Biz haqimizda (batafsil)</a></li>
+          <li><a href="index.html#courses">O'quv kurslari</a></li>
+          <li><a href="katalog.html">Kurslar katalogi</a></li>
+          <li><a href="api-sahifa.html">Davlatlar (tashqi API)</a></li>
+          <li><a href="index.html#prices">Narxlar va jadval</a></li>
+          <li><a href="index.html#terms">Ta'limiy lug'at</a></li>
+          <li><a href="aloqa.html">Aloqa va ariza</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Aloqa va manzil</h4>
+        <div class="footer-contact">
+          <p><span class="material-symbols-outlined i-20">location_on</span><span>O'zbekiston, Xorazm viloyati, Urganch shahri, Al-Xorazmiy ko'chasi, 28-uy</span></p>
+          <p><span class="material-symbols-outlined i-20">call</span><span>+998 (62) 224-00-11 / 224-00-12</span></p>
+          <p><span class="material-symbols-outlined i-20">mail</span><span>qabul@xorazmbilim.uz</span></p>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Qulaylik</h4>
+        <p>Sahifaning yuqori qismiga darhol o'tish uchun quyidagi tugmadan foydalaning.</p>
+        <a class="to-top" href="#top"><span class="material-symbols-outlined i-18">arrow_upward</span>Yuqoriga qaytish</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2025 Xorazm Bilim Markazi. Barcha huquqlar himoyalangan.</div>
+      <nav aria-label="Pastki menyu">
+        <ul>
+          <li><a href="batafsil.html">Markaz haqida</a></li>
+          <li><a href="index.html#prices">Narxlar</a></li>
+          <li><a href="aloqa.html">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<a class="up-btn" href="#top" aria-label="Sahifa boshiga qaytish"><span class="material-symbols-outlined">arrow_upward</span></a>
+
+<script src="js/ui.js"></script>
+</body>
+</html>

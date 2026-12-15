@@ -1,0 +1,199 @@
+[
+  {
+    "id": 1,
+    "kod": "frontend",
+    "nomi": "Frontend dasturlash",
+    "kategoriya": "IT va dasturlash",
+    "narx": 600000,
+    "mavjud": true,
+    "davomiylik": 3,
+    "daraja": "Boshlang'ich",
+    "rasm": "rasmlar/laboratoriya.jpg",
+    "teglar": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tavsif": "Veb-saytlarni noldan yaratish: HTML5, CSS3 va JavaScript. Kurs oxirida portfolio loyihasi tayyorlanadi."
+  },
+  {
+    "id": 2,
+    "kod": "backend",
+    "nomi": "Backend dasturlash",
+    "kategoriya": "IT va dasturlash",
+    "narx": 700000,
+    "mavjud": true,
+    "davomiylik": 3,
+    "daraja": "O'rta",
+    "rasm": "rasmlar/laboratoriya.jpg",
+    "teglar": [
+      "Python",
+      "Django",
+      "SQL"
+    ],
+    "tavsif": "Server tomonini o'rganish: Python, Django, ma'lumotlar bazasi va API yaratish."
+  },
+  {
+    "id": 3,
+    "kod": "",
+    "nomi": "Python asoslari",
+    "kategoriya": "IT va dasturlash",
+    "narx": 500000,
+    "mavjud": true,
+    "davomiylik": 2,
+    "daraja": "Boshlang'ich",
+    "rasm": "rasmlar/laboratoriya.jpg",
+    "teglar": [
+      "Python",
+      "algoritm"
+    ],
+    "tavsif": "Dasturlashga birinchi qadam: o'zgaruvchilar, sikllar, funksiyalar va kichik loyihalar."
+  },
+  {
+    "id": 4,
+    "kod": "",
+    "nomi": "Grafik dizayn",
+    "kategoriya": "IT va dasturlash",
+    "narx": 480000,
+    "mavjud": false,
+    "davomiylik": 4,
+    "daraja": "Boshlang'ich",
+    "rasm": "rasmlar/hero.jpg",
+    "teglar": [
+      "Figma",
+      "UI",
+      "yangi"
+    ],
+    "tavsif": "Figma yordamida interfeys va grafik dizayn asoslari. Hozircha guruh to'lgan."
+  },
+  {
+    "id": 5,
+    "kod": "",
+    "nomi": "Kompyuter savodxonligi",
+    "kategoriya": "IT va dasturlash",
+    "narx": 250000,
+    "mavjud": true,
+    "davomiylik": 2,
+    "daraja": "Boshlang'ich",
+    "rasm": "rasmlar/hero.jpg",
+    "teglar": [
+      "Word",
+      "Excel",
+      "internet"
+    ],
+    "tavsif": "Kompyuterda ishlash, ofis dasturlari va internetdan xavfsiz foydalanish."
+  },
+  {
+    "id": 6,
+    "kod": "ielts",
+    "nomi": "IELTS English",
+    "kategoriya": "Xorijiy tillar",
+    "narx": 550000,
+    "mavjud": true,
+    "davomiylik": 6,
+    "daraja": "Yuqori",
+    "rasm": "rasmlar/kutubxona.jpg",
+    "teglar": [
+      "IELTS",
+      "Band 7.0+",
+      "speaking"
+    ],
+    "tavsif": "Xalqaro imtihonga intensiv tayyorlov: Reading, Writing, Listening va Speaking."
+  },
+  {
+    "id": 7,
+    "kod": "russian",
+    "nomi": "Rus tili (so'zlashuv)",
+    "kategoriya": "Xorijiy tillar",
+    "narx": 400000,
+    "mavjud": true,
+    "davomiylik": 4,
+    "daraja": "O'rta",
+    "rasm": "rasmlar/kutubxona.jpg",
+    "teglar": [
+      "so'zlashuv",
+      "grammatika"
+    ],
+    "tavsif": "Ravon so'zlashuv va amaliy grammatika. Har hafta suhbat mashg'ulotlari."
+  },
+  {
+    "id": 8,
+    "kod": "",
+    "nomi": "General English",
+    "kategoriya": "Xorijiy tillar",
+    "narx": 420000,
+    "mavjud": true,
+    "davomiylik": 6,
+    "daraja": "Boshlang'ich",
+    "rasm": "rasmlar/kutubxona.jpg",
+    "teglar": [
+      "CEFR",
+      "A1-B1"
+    ],
+    "tavsif": "Ingliz tilini noldan o'rganish va CEFR B1 darajasigacha yetish."
+  },
+  {
+    "id": 9,
+    "kod": "",
+    "nomi": "Koreys tili",
+    "kategoriya": "Xorijiy tillar",
+    "narx": 450000,
+    "mavjud": false,
+    "davomiylik": 6,
+    "daraja": "Boshlang'ich",
+    "rasm": "rasmlar/kutubxona.jpg",
+    "teglar": [
+      "TOPIK",
+      "yangi"
+    ],
+    "tavsif": "Hangul alifbosi va TOPIK imtihoniga tayyorgarlik. Yangi guruh tez orada ochiladi."
+  },
+  {
+    "id": 10,
+    "kod": "math",
+    "nomi": "Matematika (abituriyentlar)",
+    "kategoriya": "Aniq fanlar",
+    "narx": 450000,
+    "mavjud": true,
+    "davomiylik": 6,
+    "daraja": "O'rta",
+    "rasm": "rasmlar/zal.jpg",
+    "teglar": [
+      "abituriyent",
+      "mock test"
+    ],
+    "tavsif": "Oliy o'quv yurtlariga kirish uchun kompleks tayyorgarlik va haftalik mock imtihonlar."
+  },
+  {
+    "id": 11,
+    "kod": "logic",
+    "nomi": "Mantiq va olimpiada",
+    "kategoriya": "Aniq fanlar",
+    "narx": 350000,
+    "mavjud": true,
+    "davomiylik": 4,
+    "daraja": "Yuqori",
+    "rasm": "rasmlar/zal.jpg",
+    "teglar": [
+      "mantiq",
+      "olimpiada"
+    ],
+    "tavsif": "Mantiqiy masalalar va olimpiada savollarini yechish ko'nikmalari."
+  },
+  {
+    "id": 12,
+    "kod": "",
+    "nomi": "Fizika",
+    "kategoriya": "Aniq fanlar",
+    "narx": 400000,
+    "mavjud": true,
+    "davomiylik": 5,
+    "daraja": "O'rta",
+    "rasm": "rasmlar/zal.jpg",
+    "teglar": [
+      "mexanika",
+      "elektr"
+    ],
+    "tavsif": "Fizika fanining asosiy bo'limlari va masalalar yechish metodikasi."
+  }
+]
